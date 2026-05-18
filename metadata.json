@@ -1,0 +1,6 @@
+{
+  "name": "Jetpack Compose Mini Quiz",
+  "description": "Kiểm tra kiến thức về Jetpack Compose với bộ câu hỏi trắc nghiệm tổng hợp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
